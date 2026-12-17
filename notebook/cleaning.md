@@ -16,3 +16,6 @@
 
 ## Đề xuất
 - Loại bỏ address, category, title, body, source, time, currency, price_display, year
+
+## Kiểm tra outlier
+- Bản ghi có giá 52500 bị lỗi nhập giá trị, giá đúng nằm trong title/body
