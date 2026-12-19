@@ -124,7 +124,6 @@ Các biến phải học từ dữ liệu, gồm số tin mỗi thành phố `ci
   - M2: hiệu ứng cố định theo thành phố.
   - Sai số chuẩn cluster theo thành phố; p-value hiệu chỉnh Benjamini–Hochberg (FDR).
 - **Bảng premium:** tiện nghi X đi kèm giá chênh bao nhiêu %, tính bằng `exp(γ) − 1` kèm khoảng tin cậy 95%.
-- **So sánh khả năng dự báo trên 5 fold test:** mô hình ngây thơ, M1, M2.
 
 ### `Phan_Tich_Vi_Tri.ipynb`: xếp hạng bang và thành phố theo mức "đáng tiền"
 - **Điểm T của mỗi tin**, tính theo phân vị trong cùng nhóm số phòng ngủ:
