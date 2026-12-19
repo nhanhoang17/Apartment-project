@@ -22,6 +22,7 @@ Apartment-project/
 │   └── data_final.csv                           # đầu ra của feature_engineering.ipynb
 ├── notebooks/
 │   ├── eda.ipynb
+│   ├── output/                                  # output của Phan_Tich_Tien_Nghi.ipynb
 │   ├── data_cleaning.ipynb
 │   ├── feature_engineering.ipynb
 │   ├── visualization.ipynb
